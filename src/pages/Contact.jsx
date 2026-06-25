@@ -26,7 +26,7 @@ function Contact() {
 
           <textarea
             rows="5"
-            placeholder="Your Message"
+            placeholder="Your Message..."
             className="w-full p-4 bg-gray-800 rounded-lg outline-none focus:ring-2 focus:ring-blue-500"
           ></textarea>
 
